@@ -1,0 +1,139 @@
+VALID STRUCTURE IDS (use only these in a condition's site list). Grouped by diagram; an id may appear in several diagrams.
+
+[sys-cardio] Cardiovascular system
+  deep-veins, saphenous-vein, leg-arteries, arm-arteries, jugular-vein, carotid-artery, ivc, svc, aorta, pulmonary-trunk, heart
+
+[sys-resp] Respiratory system
+  pleura, lungs, diaphragm, bronchi, trachea, larynx, pharynx, sinuses, nasal-cavity
+
+[sys-nervous] Nervous system
+  spinal-nerves, arm-nerves, sciatic-nerve, cauda-equina, spinal-cord, facial-nerve, trigeminal-nerve, brain
+
+[sys-senses] Special senses
+  ear, eye, nasal-cavity, tongue
+
+[sys-gi] Digestive system
+  salivary-glands, oral-cavity, pharynx, oesophagus, small-intestine, colon, appendix, rectum, anus, pancreas, duodenum, stomach, liver, gallbladder
+
+[sys-renal] Urinary system
+  ivc, aorta, renal-artery, renal-vein, ureter, kidney, adrenal, bladder, urethra
+
+[sys-endo] Endocrine system
+  hypothalamus, pituitary, pineal, thyroid, parathyroid, thymus, adrenal, pancreas, gonads
+
+[sys-msk] Musculoskeletal system
+  skull, spine, ribcage, clavicle, shoulder, humerus, forearm-bones, hand-bones, pelvis, hip, femur, knee, lower-leg-bones, achilles-tendon, foot-bones, skeletal-muscle
+
+[sys-lymph] Lymphatic and immune system
+  lymphatic-vessels, bone-marrow, thoracic-duct, spleen, thymus, tonsils, lymph-nodes
+
+[sys-repro-f] Female reproductive system
+  breast, fallopian-tube, ovary, uterus, cervix, vagina
+
+[sys-repro-m] Male reproductive system
+  vas-deferens, seminal-vesicle, prostate, penis, urethra, testis, epididymis
+
+[sys-skin] Skin, hair and nails
+  skin, hair, nails
+
+[heart] Heart — Coronal section, viewed from the front
+  pericardium, ivc, svc, pulmonary-veins, pulmonary-trunk, myocardium, right-atrium, right-ventricle, left-atrium, left-ventricle, septum, aorta, papillary-muscles, tricuspid-valve, mitral-valve, aortic-valve, pulmonary-valve, coronary-arteries, his-purkinje, av-node, sa-node
+
+[artery] Artery wall — Cut away to show each layer
+  tunica-intima, internal-elastic-lamina, tunica-media, external-elastic-lamina, tunica-adventitia, vasa-vasorum, lumen, atheroma, thrombus
+
+[vein] Vein and valves — Lengthwise section of a deep leg vein
+  calf-muscle-pump, lumen, vein-wall, venous-valve, thrombus, incompetent-valve
+
+[blood] Blood — Cells suspended in plasma, magnified about 2,000 times
+  plasma, red-blood-cell, neutrophil, lymphocyte, monocyte, eosinophil, basophil, platelet
+
+[lung] Lungs — Lobes, airways and blood supply, viewed from the front
+  pleura, right-upper-lobe, right-middle-lobe, right-lower-lobe, left-upper-lobe, left-lower-lobe, diaphragm, pulmonary-trunk, pulmonary-veins, bronchioles, bronchi, trachea, carina
+
+[alveoli] Alveoli — End of the airway tree, magnified
+  terminal-bronchiole, alveolar-sac, pulmonary-capillary, interstitium, type-1-pneumocyte, surfactant, type-2-pneumocyte, alveolar-macrophage
+
+[brain] Brain — Left side view, front of the head to the left
+  meninges, brainstem, cerebellum, frontal-lobe, parietal-lobe, occipital-lobe, temporal-lobe, motor-cortex, sensory-cortex, brocas-area, wernickes-area, visual-cortex, deep-brain
+
+[brain-mid] Deep brain — Brain cut down the midline, front to the left
+  prefrontal-cortex, cerebellum, corpus-callosum, ventricles, basal-ganglia, thalamus, pineal, hypothalamus, optic-chiasm, pituitary, hippocampus, midbrain, substantia-nigra, pons, medulla, spinal-cord
+
+[spinal] Spinal cord — Cross-section, back of the body at the top
+  dura-mater, subarachnoid-space, spinal-nerve, dorsal-root, dorsal-root-ganglion, ventral-root, white-matter, dorsal-columns, corticospinal-tract, spinothalamic-tract, grey-matter, dorsal-horn, ventral-horn, central-canal
+
+[neuron] Neuron — A myelinated motor neuron and its synapse
+  dendrites, soma, axon-hillock, axon, myelin-sheath, node-of-ranvier, axon-terminal, synapse
+
+[eye] Eye — Horizontal section, front of the eye to the left
+  optic-nerve, retinal-vessels, sclera, choroid, retina, vitreous-humour, macula, optic-disc, ciliary-body, aqueous-humour, lens, iris, pupil, cornea, conjunctiva, eyelid
+
+[ear] Ear — Outer, middle and inner ear, cut from front to back
+  mastoid, pinna, ear-canal, eustachian-tube, middle-ear, tympanic-membrane, ossicles, vestibule, semicircular-canals, cochlea, vestibulocochlear-nerve
+
+[stomach] Stomach — Opened from the front to show the lining
+  duodenum, oesophagus, gastric-body, fundus, antrum, cardia, lower-oesophageal-sphincter, pylorus, lesser-curvature
+
+[gut-wall] Gut wall — The same four layers run from the oesophagus to the anus
+  gut-lumen, serosa, longitudinal-muscle, myenteric-plexus, circular-muscle, submucosa, submucosal-plexus, lymphoid-follicle, muscularis-mucosae, mucosa
+
+[hepatobiliary] Liver, gallbladder and pancreas — Viewed from the front, stomach removed
+  portal-vein, hepatic-artery, liver-right-lobe, liver-left-lobe, gallbladder, cystic-duct, common-bile-duct, duodenum, pancreas, pancreatic-duct, ampulla
+
+[lobule] Liver lobule — The liver’s repeating hexagonal unit, about 1 mm across
+  hepatocyte, sinusoid, bile-canaliculus, kupffer-cell, central-vein, portal-triad
+
+[villus] Intestinal villi — Lining of the small intestine, magnified
+  lamina-propria, villus-capillaries, lacteal, enterocyte, microvilli, goblet-cell, intestinal-crypt
+
+[kidney] Kidney — Coronal section through the middle
+  renal-capsule, renal-cortex, renal-medulla, arcuate-arteries, ureter, renal-pelvis, renal-calyces, renal-papilla, renal-artery, renal-vein, nephron
+
+[nephron] Nephron — One filtering unit, unravelled
+  vasa-recta, peritubular-capillaries, afferent-arteriole, efferent-arteriole, bowmans-capsule, glomerulus, pct, descending-limb, loop-of-henle, thick-ascending-limb, juxtaglomerular-apparatus, dct, collecting-duct
+
+[glomerulus] Glomerulus — The filter, and its three-layer barrier magnified
+  bowmans-capsule, bowmans-space, afferent-arteriole, efferent-arteriole, capillary-tuft, mesangial-cell, fenestrated-endothelium, capillary-lumen, glomerular-basement-membrane, podocyte, urinary-space
+
+[bladder] Bladder — Coronal section, viewed from the front
+  pelvic-floor, ureter, detrusor, bladder-mucosa, trigone, internal-sphincter, urethra, external-sphincter
+
+[thyroid] Thyroid gland — Front of the neck, with a follicle magnified
+  larynx, trachea, recurrent-laryngeal-nerve, thyroid-lobes, isthmus, parathyroid, thyroid-follicle, colloid, c-cell
+
+[adrenal] Adrenal gland — Gland on top of the kidney, with its layers cut open
+  kidney, adrenal-capsule, zona-glomerulosa, zona-fasciculata, zona-reticularis, adrenal-medulla, adrenal-vein
+
+[pituitary] Pituitary gland — Side view, hanging beneath the hypothalamus
+  sella-turcica, hypothalamus, optic-chiasm, infundibulum, portal-vessels, anterior-pituitary, posterior-pituitary
+
+[islet] Pancreatic islet — An islet of Langerhans among enzyme-making acini
+  pancreatic-acinus, pancreatic-ductule, islet, islet-capillary, beta-cell, alpha-cell, delta-cell
+
+[bone] Long bone — A femur cut lengthwise, with compact bone magnified
+  periosteum, diaphysis, medullary-cavity, epiphysis, growth-plate, articular-cartilage, nutrient-artery, osteon, osteocyte, osteoblast, osteoclast
+
+[knee] Knee joint — Right knee, bent, viewed from the front with the kneecap folded down
+  synovium, femur, knee-cartilage, tibia, fibula, medial-meniscus, lateral-meniscus, acl, pcl, mcl, lcl, patella, patellar-tendon, quadriceps-tendon
+
+[vertebra] Lumbar spine — Two vertebrae and a disc, side view with the canal opened
+  anterior-longitudinal-ligament, vertebral-body, intervertebral-disc, nucleus-pulposus, spinal-canal, cauda-equina, nerve-root, ligamentum-flavum, facet-joint, spinous-process
+
+[muscle] Skeletal muscle — From muscle belly down to the sarcomere
+  tendon, muscle-belly, fascicle, muscle-fibre, neuromuscular-junction, myofibril, actin, myosin, z-disc, m-line
+
+[lymph-node] Lymph node — Cut through the middle
+  afferent-lymphatic, hilum-vessels, efferent-lymphatic, node-capsule, subcapsular-sinus, paracortex, medulla-node, node-follicle
+
+[female-pelvis] Uterus, tubes and ovaries — Viewed from the front, opened to show the layers
+  fallopian-tube, fimbriae, ovary, ovarian-follicle, corpus-luteum, uterus, myometrium, endometrium, cervix, vagina
+
+[breast] Breast — Side view, cut through the nipple
+  ribcage, pectoralis-major, breast-fat, suspensory-ligaments, breast-lobule, lactiferous-duct, areola, nipple, axillary-nodes
+
+[male-pelvis] Male pelvis — Side view, cut down the midline, front to the left
+  pubic-symphysis, rectum, bladder, seminal-vesicle, prostate, prostate-peripheral-zone, prostate-transition-zone, vas-deferens, urethra, corpus-cavernosum, corpus-spongiosum, pampiniform-plexus, tunica-vaginalis, testis, epididymis
+
+[skin-section] Skin — A block of skin from the surface down to the fat
+  hypodermis, dermis, dermal-vessels, sensory-receptors, sweat-gland, hair-follicle, hair, sebaceous-gland, arrector-pili, stratum-basale, melanocyte, epidermis, stratum-corneum
